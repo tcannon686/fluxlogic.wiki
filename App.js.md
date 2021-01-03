@@ -1,8 +1,3 @@
-## Functions
-- PageChanger
-- TabPanel
-- App
-
 ## PageChanger (props)
 
 
