@@ -1,1 +1,1 @@
-test
+Wire.js takes in the x and y's of two points and uses SVG <path> to create a wire between the two selected points.
