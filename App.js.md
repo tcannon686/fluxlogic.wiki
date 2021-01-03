@@ -1,3 +1,3 @@
 ### Functions
-hello  
-heasdad
+1. asdada
+2. asdasd
