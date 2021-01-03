@@ -3,8 +3,9 @@
 - TabPanel
 - App
 
-### PageChanger(props)
+### PageChanger (props)
 
-### TabPanel(props)
+### TabPanel (props)
 
 ### App()
+#### Arrow Functions
